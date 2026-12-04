@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KDJ — Kim Dongjun</title>
+  <meta name="description" content="KDJ (Kim Dongjun). Web, sound, motion, garment." />
+  <meta name="theme-color" content="#0a0a09" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=JetBrains+Mono:wght@300;400&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ───────── TOP BAR ───────── -->
+  <header class="bar">
+    <a href="#top" class="bar__mark" aria-label="KDJ home">
+      <span class="glyph" aria-hidden="true"></span>KDJ
+    </a>
+    <nav class="bar__nav" aria-label="Primary">
+      <a href="#index">Index</a>
+      <a href="#work">Work</a>
+      <a href="#manifest">Manifest</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ───────── HERO : BLACK SUN ───────── -->
+  <section class="hero" id="top">
+    <canvas class="hero__dust" aria-hidden="true"></canvas>
+
+    <div class="hero__sun" aria-hidden="true">
+      <div class="sun__halo"></div>
+      <div class="sun__corona"></div>
+      <div class="sun__disc"></div>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="hero__k">K</span><span class="hero__d">D</span><span class="hero__j">J</span>
+      <span class="sr-only">Kim Dongjun</span>
+    </h1>
+
+    <div class="hero__meta hero__meta--tl mono">
+      <span>SUBJECT</span>
+      <span>KIM DONGJUN / 김동준</span>
+    </div>
+    <div class="hero__meta hero__meta--tr mono">
+      <span>STATUS</span>
+      <span><i class="pulse"></i> ACTIVE</span>
+    </div>
+    <div class="hero__meta hero__meta--bl mono">
+      <span>DISCIPLINES</span>
+      <span>WEB · SOUND · MOTION · GARMENT</span>
+    </div>
+    <div class="hero__meta hero__meta--br mono">
+      <span>LOCAL TIME</span>
+      <span class="js-clock">--:--:--</span>
+    </div>
+
+    <a href="#index" class="hero__descend mono" aria-label="Scroll down">
+      <span>DESCEND</span><i></i>
+    </a>
+  </section>
+
+  <!-- ───────── INDEX : FOUR MONOLITHS ───────── -->
+  <section class="index" id="index">
+    <div class="sect-head">
+      <span class="mono">01</span>
+      <h2>Index</h2>
+      <span class="mono sect-head__note">Four disciplines. One hand.</span>
+    </div>
+
+    <div class="monoliths">
+      <article class="monolith reveal">
+        <span class="monolith__no mono">01</span>
+        <div class="monolith__sigil sigil--web" aria-hidden="true"></div>
+        <h3>Web</h3>
+        <p class="kr">웹사이트</p>
+        <p class="monolith__desc">Interfaces built as architecture. Sites, tools, systems.</p>
+      </article>
+      <article class="monolith reveal">
+        <span class="monolith__no mono">02</span>
+        <div class="monolith__sigil sigil--sound" aria-hidden="true"></div>
+        <h3>Sound</h3>
+        <p class="kr">음악</p>
+        <p class="monolith__desc">Low frequencies, slow pressure. Composition and production.</p>
+      </article>
+      <article class="monolith reveal">
+        <span class="monolith__no mono">03</span>
+        <div class="monolith__sigil sigil--motion" aria-hidden="true"></div>
+        <h3>Motion</h3>
+        <p class="kr">영상</p>
+        <p class="monolith__desc">Moving image. Direction, editing, atmosphere.</p>
+      </article>
+      <article class="monolith reveal">
+        <span class="monolith__no mono">04</span>
+        <div class="monolith__sigil sigil--garment" aria-hidden="true"></div>
+        <h3>Garment</h3>
+        <p class="kr">패션</p>
+        <p class="monolith__desc">Objects worn on the body. Leather, metal, drape.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ───────── WORK : ARCHIVE LIST ───────── -->
+  <section class="work" id="work">
+    <div class="sect-head">
+      <span class="mono">02</span>
+      <h2>Work</h2>
+      <span class="mono sect-head__note">Archive / ongoing</span>
+    </div>
+
+    <ol class="archive">
+      <li class="archive__row reveal">
+        <span class="mono">W—01</span>
+        <span class="archive__title">DAW</span>
+        <span class="archive__desc">Browser-based music workstation</span>
+        <span class="mono archive__tag">Web / Sound</span>
+        <span class="mono">2026</span>
+      </li>
+      <li class="archive__row reveal">
+        <span class="mono">W—02</span>
+        <span class="archive__title">Grist</span>
+        <span class="archive__desc">Words linked like neurons. Ideas found by machine.</span>
+        <span class="mono archive__tag">Web</span>
+        <span class="mono">2026</span>
+      </li>
+      <li class="archive__row reveal">
+        <span class="mono">W—03</span>
+        <span class="archive__title">The Deep</span>
+        <span class="archive__desc">Website for the artist the deep</span>
+        <span class="mono archive__tag">Web / Sound</span>
+        <span class="mono">2026</span>
+      </li>
+      <li class="archive__row reveal">
+        <span class="mono">G—01</span>
+        <span class="archive__title">Stud Belt</span>
+        <span class="archive__desc">Hand-cut leather, 3D-printed buckle and studs</span>
+        <span class="mono archive__tag">Garment</span>
+        <span class="mono">2026</span>
+      </li>
+      <li class="archive__row reveal">
+        <span class="mono">M—01</span>
+        <span class="archive__title">VR Experience</span>
+        <span class="archive__desc">Graduation project, built with a team</span>
+        <span class="mono archive__tag">Motion</span>
+        <span class="mono">—</span>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ───────── MANIFEST ───────── -->
+  <section class="manifest" id="manifest">
+    <div class="sect-head sect-head--light">
+      <span class="mono">03</span>
+      <h2>Manifest</h2>
+      <span class="mono sect-head__note">Principles</span>
+    </div>
+
+    <div class="manifest__body">
+      <p class="reveal">Built to last.</p>
+      <p class="reveal">Built to be repaired.</p>
+      <p class="reveal">Shaped by the body that uses it.</p>
+      <p class="reveal">For no class. For no nation.</p>
+      <p class="reveal manifest__last">Make the whole larger. <span class="iri">Take nothing.</span></p>
+    </div>
+  </section>
+
+  <!-- ───────── CONTACT ───────── -->
+  <section class="contact" id="contact">
+    <div class="sect-head sect-head--light">
+      <span class="mono">04</span>
+      <h2>Contact</h2>
+      <span class="mono sect-head__note">Open channel</span>
+    </div>
+
+    <a class="contact__mail reveal" href="mailto:hello@example.com">hello@example.com</a>
+
+    <ul class="contact__links mono">
+      <li><a href="#" rel="noopener">Instagram ↗</a></li>
+      <li><a href="https://github.com/user72769759" rel="noopener" target="_blank">GitHub ↗</a></li>
+    </ul>
+  </section>
+
+  <footer class="foot mono">
+    <span>© <span class="js-year">2026</span> KDJ</span>
+    <span>Kim Dongjun</span>
+    <span class="js-clock">--:--:--</span>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
