@@ -17,7 +17,7 @@ Land shapes load at runtime from Natural Earth 1:110m (`world-atlas` on jsDelivr
 
 At the top of `globe.js`:
 
-- `SEA`, `LAND`: colours
+- `C`: colour palette (ocean, forest, desert, ice, atmosphere)
 - `SPEED`: degrees per second
 - `START_LON`: longitude facing you on load (132 = Korea)
 - `TILT`, `PITCH`: angle of the axis
