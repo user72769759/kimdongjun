@@ -1,27 +1,28 @@
-# KDJ — Kim Dongjun
+# KDJ
 
-Personal website of KDJ (Kim Dongjun): web, sound, motion, garment.
+Personal website of KDJ (Kim Dongjun).
 
-Black sun, bone, stone, pearl. Minimal / futurist / primitive.
+White page. One Earth in the centre.
 
-## Structure
+## Files
 
-- `index.html`: single page (Hero, Index, Work, Manifest, Contact)
-- `styles.css`: all styling (colors are CSS variables at the top)
-- `main.js`: clock, scroll reveal, drifting dust in the hero
+- `index.html`: the page
+- `style.css`: layout and the three corner labels
+- `globe.js`: the 3D globe, drawn pixel by pixel on a canvas (no libraries). Drag it to spin.
 - `favicon.svg`
 
-No build step. Plain static files.
+Land shapes load at runtime from Natural Earth 1:110m (`world-atlas` on jsDelivr). If that fails, a plain sphere is shown.
 
-## Edit
+## Tweak
 
-- **Work list:** edit the `<li class="archive__row">` items in `index.html`
-- **Contact:** replace `hello@example.com` and the Instagram `href="#"`
-- **Colors:** `:root` variables in `styles.css`
+At the top of `globe.js`:
+
+- `SEA`, `LAND`: colours
+- `SPEED`: degrees per second
+- `START_LON`: longitude facing you on load (132 = Korea)
+- `TILT`, `PITCH`: angle of the axis
 
 ## Deploy (Cloudflare Pages)
-
-Connect this repo in Cloudflare Pages:
 
 - Framework preset: **None**
 - Build command: *(empty)*
